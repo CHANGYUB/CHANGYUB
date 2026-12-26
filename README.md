@@ -1,25 +1,41 @@
-<img src="./studio.png" width="100%" alt="CHANGYUB의 픽셀 작업실. 서울의 밤을 배경으로 헤드셋을 쓴 다람쥐가 코딩하고, 옆에선 로봇 팔이 별을 집어요.">
+<img src="./studio.png" width="100%" alt="서울의 밤을 배경으로 다람쥐와 로봇 팔, 달력이 놓인 픽셀 작업실">
 
-<p align="center">
-  <strong>안녕하세요, 장창엽입니다.</strong><br>
-  제가 참여한 세 프로젝트를 작업실 그림 속에 숨겨 뒀어요.
-</p>
+<div align="center">
 
-### <img src="./daram.png" width="30" height="30" align="absmiddle" alt=""> [AI 운영 대타, 다람](https://github.com/CHANGYUB/Hateslop-mini-Hackathon)
+# 장창엽 · Changyub Jang
 
-“워크숍을 온라인으로 바꿔 줘. 시간은 그대로.”<br>
-다람은 세 부서의 기록을 대조해 공지 초안과 실습 자료를 고치고, 예약금 환불 조건이 불분명하면 확인할 일로 남겨요.
+**AI 영상 기획 · 사운드 디자인 · 인터랙티브 콘텐츠**
 
-`TypeScript` `React` `Node.js` · [기록 검색 코드](https://github.com/CHANGYUB/Hateslop-mini-Hackathon/blob/main/src/shared/opsLogic.ts#L404)
+피아노를 연주하고 영상을 편집하다가, 관객이 직접 다음 장면을 여는 작업을 시작했습니다.<br>
+어떤 소리를 먼저 들려줄지, 관객의 손이 어디에서 멈출지 생각하며 만듭니다.
 
-### <img src="./arm.png" width="30" height="30" align="absmiddle" alt=""> [로봇 팔 시뮬레이터](https://github.com/CHANGYUB/robotarm)
+</div>
 
-관절 하나를 돌리면 손끝은 어디로 갈까요? 좌우 방향키로 세 번째 관절을 돌리면 회전과 평행이동 행렬로 집게의 위치를 다시 계산해요.
+## 소리로 여는 장면
 
-`Python` `Pygame` `NumPy` · [집게 위치 계산](https://github.com/CHANGYUB/robotarm/blob/main/README.md?plain=1#L86-L124)
+### [심층화 〈CorDive〉](https://github.com/Nickey302/Cordive) &nbsp; · &nbsp; ATC 2024
 
-### <img src="./dates.png" width="30" height="30" align="absmiddle" alt=""> [아티스트 캘린더](https://github.com/CHANGYUB/boktathon)
+**눈을 감아도 물속으로 들어가는 순간을 알 수 있을까?**
 
-좋아하는 가수의 일정을 달력에서 확인하고, 공연 날짜에 예매 시간이나 준비물을 메모할 수 있는 팀 프로젝트예요.
+처음엔 음악이 흐릅니다. 화면을 길게 누르면 음악이 작아지고, 손을 떼면 다시 들립니다. 잠수하는 순간에는 물속 소리로 공간이 바뀝니다.
 
-`JavaScript` `React` · [메모 저장 코드](https://github.com/CHANGYUB/boktathon/blob/main/frontend/src/components/SchedulePage.js#L106-L114)
+팀에서 장면별 소리를 고르고, 누르는 시간과 화면 전환에 맞춰 재생 시점과 음량을 조절하는 작업을 맡았습니다.
+
+[사운드 작업 기록 ↗](https://github.com/Nickey302/Cordive/commit/91d74ff2d9dfa459f07a824a753f553ae4f99a92)
+
+## 픽셀 작업실에 숨은 세 가지 프로젝트
+
+### <img src="./dates.png" width="28" height="28" align="absmiddle" alt=""> [아티스트 캘린더](https://github.com/CHANGYUB/boktathon)
+
+**공연 날짜 옆에 무엇을 적어 두고 싶을까?**<br>
+좋아하는 가수의 일정을 보면서 예매 시간과 챙겨 갈 물건을 같은 날짜에 메모할 수 있는 팀 프로젝트입니다.
+
+### <img src="./daram.png" width="28" height="28" align="absmiddle" alt=""> [AI 운영 대타, 다람](https://github.com/CHANGYUB/Hateslop-mini-Hackathon)
+
+**“워크숍을 온라인으로 바꿔 줘. 시간은 그대로.”**<br>
+하나의 요청이 세 부서에 어떻게 전달되는지 다룹니다. 공지와 실습 자료는 함께 고치고, 예약금 환불처럼 사람의 판단이 필요한 일은 따로 남깁니다.
+
+### <img src="./arm.png" width="28" height="28" align="absmiddle" alt=""> [로봇 팔 시뮬레이터](https://github.com/CHANGYUB/robotarm)
+
+**관절 하나를 움직이면 손끝은 어디로 갈까?**<br>
+방향키를 누르면 세 번째 관절이 돌아갑니다. 각도가 달라질 때 집게가 그리는 경로를 눈으로 따라갈 수 있습니다.
